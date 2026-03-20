@@ -1,0 +1,3 @@
+ACTION!="add|change", GOTO="noctalia_shake_cursor_end"
+SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_MOUSE}=="1", TAG+="uaccess"
+LABEL="noctalia_shake_cursor_end"
