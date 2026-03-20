@@ -202,8 +202,8 @@ class PointerDeviceMonitor:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Detect sustained shake gestures from mouse motion.")
     parser.add_argument("--window-ms", type=int, default=550)
-    parser.add_argument("--min-horizontal-path", type=float, default=70.0)
-    parser.add_argument("--max-net-ratio", type=float, default=0.65)
+    parser.add_argument("--min-horizontal-path", type=float, default=85.0)
+    parser.add_argument("--max-net-ratio", type=float, default=0.60)
     parser.add_argument("--max-vertical-ratio", type=float, default=1.4)
     parser.add_argument("--min-direction-changes", type=int, default=2)
     parser.add_argument("--min-horizontal-delta", type=float, default=1.0)
